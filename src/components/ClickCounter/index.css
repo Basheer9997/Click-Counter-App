@@ -1,0 +1,54 @@
+body {
+  margin: 0px;
+}
+.bg-container {
+  background-color: #f1f5f8;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.counter-value {
+  color: #c20a72;
+  font-size: 900;
+}
+.heading {
+  text-align: center;
+  color: #2d3a35;
+  font-family: 'Roboto';
+  font-size: 32px;
+  font-weight: 800;
+}
+
+.description {
+  text-align: center;
+  color: #2d3a35;
+  font-family: 'Roboto';
+  font-size: 16px;
+}
+
+.button-container {
+  text-align: center;
+}
+.button {
+  color: #ffffff;
+  font-family: 'Roboto';
+  font-size: 15px;
+  font-weight: 400;
+  border: none;
+  background-color: #007bff;
+  border-radius: 4px;
+  padding: 8px 16px;
+  cursor: pointer;
+  outline: none;
+}
+
+@media screen and (min-width: 768px) {
+  .heading {
+    font-size: 50px;
+  }
+  .description {
+    font-size: 20px;
+  }
+}
